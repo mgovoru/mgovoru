@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 ## About me:
-My name is Maria Govorukhina. I enjoy bringing web design ideas to life. My aim is to grow in this field. I'm drawn to IT as it promotes freedom and prosperity. In life, we often face a choice, similar to selecting between a red or a blue pill. Right now, to me, red represents knowledge and blue stands for ignorance. I choose red.
+My name is Maria Govorukhina. In life, we often face a choice, similar to selecting between a red or a blue pill. Right now, to me, red represents knowledge and blue stands for ignorance. I choose red.
 
 ## Education:
 Ural State University  
@@ -24,8 +24,6 @@ Ural State University
 &nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://github.com/user-attachments/assets/8a048c0f-b4ac-4ae5-847a-2a503747377f" alt="альтернативный_текст" width="20%" height="20%">
 
-## Portfolio:
-https://mgovoru-app.vercel.app
 
 ## Skills:
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
